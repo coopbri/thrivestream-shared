@@ -24,8 +24,8 @@
     "zod": "^3.23.0"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^0.6.0",
-    "@changesets/cli": "^2.31.0",
+    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/cli": "^3.0.1",
     "@types/libsodium-wrappers": "^0.7.14",
     "drizzle-kit": "^0.31.4"
   }
