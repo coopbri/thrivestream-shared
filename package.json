@@ -10,6 +10,7 @@
     "./crypto": "./src/crypto/index.ts"
   },
   "scripts": {
+    "release": "changeset publish",
     "typecheck": "tsc --noEmit",
     "test": "bun test",
     "db:generate": "drizzle-kit generate",
@@ -23,6 +24,8 @@
     "zod": "^3.23.0"
   },
   "devDependencies": {
+    "@changesets/changelog-github": "^0.6.0",
+    "@changesets/cli": "^2.31.0",
     "@types/libsodium-wrappers": "^0.7.14",
     "drizzle-kit": "^0.31.4"
   }
