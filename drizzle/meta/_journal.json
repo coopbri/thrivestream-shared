@@ -155,6 +155,13 @@
       "when": 1795553193749,
       "tag": "0021_gorgeous_queen_noir",
       "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1796016767879,
+      "tag": "0022_clean_puff_adder",
+      "breakpoints": true
     }
   ]
 }
